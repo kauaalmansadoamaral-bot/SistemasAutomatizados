@@ -1,6 +1,6 @@
 # Fundamentos dos sistemas automatizados
 
-**Autor: Denner Ferreira · RA: 823127322**
+**Autor: Kauã Almansa do Amaral · RA: 824148531**
 
 ## 1. Sistemas automatizados e aplicações
 
