@@ -1,6 +1,6 @@
 # TP04 - Lógica combinacional
 
-**Autor: Denner Ferreira · RA: 823127322**
+**Autor: Kauã Almansa do Amaral · RA: 824148531**
 
 ## Variáveis e expressões
 S=solicitação, G=proteção fechada, E=emergência ativa. M=S AND G AND NOT E. O circuito de portas e o rung Ladder devem produzir as oito linhas de tabela_verdade.csv. O arquivo ladder.txt especifica cada rung, mas não é um projeto nativo do simulador.
