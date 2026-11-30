@@ -1,6 +1,6 @@
 # TP06 - Partida, retenção e parada
 
-**Autor: Denner Ferreira · RA: 823127322**
+**Autor: Kauã Almansa do Amaral · RA: 824148531**
 
 ## Programa
 MOTOR := EMG_OK AND STOP_OK AND OL_OK AND (START OR MOTOR_anterior).
