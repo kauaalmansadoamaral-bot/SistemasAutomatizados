@@ -1,6 +1,6 @@
 # TP10 - Modbus, OPC UA e MQTT
 
-**Autor: Denner Ferreira · RA: 823127322**
+**Autor: Kauã Almansa do Amaral · RA: 824148531**
 
 ## Entrega
 
