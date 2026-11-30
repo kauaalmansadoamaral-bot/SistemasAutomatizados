@@ -1,6 +1,6 @@
 # Sistemas Automatizados - atividades individuais
 
-**Autor: Denner Ferreira · RA: 823127322**
+**Autor: Kauã almansa do Amaral · RA: 824148531**
 
 USJT · Engenharia de Software · 2026/2 · Prof. Robson Calvetti.
 
